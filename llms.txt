@@ -1,0 +1,15 @@
+# Elite Elektroentreprenør AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Oslo
+- E-post: post@eliteelektro.no
+- Telefon: 55 70 80 55
+
+## Tjenester
+
+- Elektroinstallasjon: Komplette elektriske anlegg i nybygg, rehabilitering og påbygg, med belysning, sikringsskap, smarthus og el-sjekk.
+- Elbillader: Montering av elbillader hjemme, i borettslag og på arbeidsplassen, med hjelp til å velge riktig lader.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
